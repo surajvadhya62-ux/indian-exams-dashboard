@@ -14,6 +14,14 @@ drive have all appeared here.
 
 ---
 
+## UPESSC Assistant Professor (`upessc-assistant-professor`) — 1,936 posts claimed
+
+- **Seen:** 2026-12-14
+- **Headline:** UPESSC Assistant Professor Recruitment 2026 Notification Out - Apply Online for 1,936 Posts - FreeJobAlert.Com
+- **Link:** https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalZIeEpZdGRRc2J4Tk1Ebll0dHBmNE9vUXdBNG41aHdRU3NjaUtibjM3V0l3QnB2OWFteW1fMVJJMmY1Q1pVZW5TSF9fVGF5OVVVZ3FkUDEzdUlGS212SWhNbVF3d2h0a3hXTHpLUnJRbmhJUWdKYThmM1BNZndQZUtydzRNeldMXzBuUlNmNUlHM0dycGxHVVlwRDNFcjIzbFhtTWtYbTZKRTk4b2dGbm9MdFhzcW1y?oc=5
+- **Status:** unreviewed
+- **Key:** `upessc-assistant-professor|1936|2026`
+
 ## Railway Recruitment Board Non-Technical Popular Categories (`rrb-ntpc`) — 3,548 posts claimed
 
 - **Seen:** 2026-11-26
