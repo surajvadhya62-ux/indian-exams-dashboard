@@ -14,6 +14,14 @@ drive have all appeared here.
 
 ---
 
+## UPESSC Principal Recruitment (`upessc-principal`) — 2,647 posts claimed
+
+- **Seen:** 2026-12-15
+- **Headline:** UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility - Adda247
+- **Link:** https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2sxQXNlbm0yR1ZZMlo2R3puSEppYVM3NlE5SFJNc2t2ajlNQ0EyTXg1UE9ocDRRbWhwd0NFMmxkNERGYnRBbkdWQkx0czMyVTlRdzJUX2d2RmtReGkydUtpeU9FeG1PdnByTmhUOENFbDFqamQwM2phNjRfWWlIbjBOOA?oc=5
+- **Status:** unreviewed
+- **Key:** `upessc-principal|2647|2026`
+
 ## UPESSC Assistant Professor (`upessc-assistant-professor`) — 1,936 posts claimed
 
 - **Seen:** 2026-12-14
