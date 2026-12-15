@@ -14,6 +14,14 @@ drive have all appeared here.
 
 ---
 
+## Railway Recruitment Board Non-Technical Popular Categories (`rrb-ntpc`) — 1,688 posts claimed
+
+- **Seen:** 2026-12-15
+- **Headline:** RRB NTPC UG notification 2026 out for 1,688 vacancies: Check eligibility and how to apply - Education Times
+- **Link:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcnZSVFRKTVpyREEwMTFZLUJkdU1DUkxWQk1JcGlFWXBETENseGROclRZa29yelFzZjhCTElCUTZVSHNYQmRxYjhGcTNyU0J1SF9VQkhjX2RXWDkybXVTRUNzc2RCT3VONVNZOHZGbmF5ZEN3eElLTnFaeUlTR0NUcUVXOGxnNVllNHJZSURoR29UYjAzeE5BalRkVzRMZWdrQTJWZnpjLTdqVDIzaExqYV9JZUF2dklITTBNZHFfc0tta3Fad1Z3QnpCZGFsbTMzR3FHU3BJR0EzbS1tMmV3X3lybw?oc=5
+- **Status:** unreviewed
+- **Key:** `rrb-ntpc|1688|2026`
+
 ## UPESSC Principal Recruitment (`upessc-principal`) — 2,647 posts claimed
 
 - **Seen:** 2026-12-15
