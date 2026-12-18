@@ -14,6 +14,14 @@ drive have all appeared here.
 
 ---
 
+## Railway Recruitment Board Group D (`rrb-group-d`) — 1 posts claimed
+
+- **Seen:** 2026-12-18
+- **Headline:** RRB Group D Notification 2026 Out, Total 35,600 Level 1 Vacancies Approved By Ministry of Railway - Adda247
+- **Link:** https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFFlbGV4MndQSUxoVXZfZFpUY2pIeVU0enBTSHR1SmhoLUh1SlJjY0RnMm5PRkdrNHdUNjJSTFpnbE90bUlrY3lpalBtTlljQ0RpUDM4QzFsVlRLd3ZiWENUaE9seTBfVlE2Tm1RMHo?oc=5
+- **Status:** unreviewed
+- **Key:** `rrb-group-d|1|2026`
+
 ## Railway Recruitment Board Non-Technical Popular Categories (`rrb-ntpc`) — 1,688 posts claimed
 
 - **Seen:** 2026-12-15
