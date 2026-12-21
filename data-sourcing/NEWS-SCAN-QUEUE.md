@@ -14,6 +14,14 @@ drive have all appeared here.
 
 ---
 
+## Railway Recruitment Board Group D (`rrb-group-d`) — 35,600 posts claimed
+
+- **Seen:** 2026-12-21
+- **Headline:** RRB Group D Notification 2026, 35,600 Vacancies Approved, Check Notification PDF, Eligibility and Exam Date - Adda247
+- **Link:** https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFFlbGV4MndQSUxoVXZfZFpUY2pIeVU0enBTSHR1SmhoLUh1SlJjY0RnMm5PRkdrNHdUNjJSTFpnbE90bUlrY3lpalBtTlljQ0RpUDM4QzFsVlRLd3ZiWENUaE9seTBfVlE2Tm1RMHo?oc=5
+- **Status:** unreviewed
+- **Key:** `rrb-group-d|35600|2026`
+
 ## Railway Recruitment Board Group D (`rrb-group-d`) — 1 posts claimed
 
 - **Seen:** 2026-12-18
